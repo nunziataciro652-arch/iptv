@@ -37,3 +37,5 @@ https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGc
 http://92.118.39.47:8081/skyarena/index.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie@US",F1 Channel
 https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
+#EXTINF:-1 tvg-id="SouthPark.de@SD",South Park (1080p)
+https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8
